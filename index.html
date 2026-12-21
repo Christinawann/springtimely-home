@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Springtime Daisies · 万物复苏</title>
+<meta name="description" content="Springtime Daisies: tarot, compatibility and monthly fortune readings for reflection and entertainment, and the Springtime Oracle Box.">
+<link rel="icon" href="https://reading.springtimely.com/logo.png">
+<style>
+:root{--bg:#FBF5EC;--bg2:#F1E2CB;--card:#FFFDF9;--ink:#4A3427;--mute:#8A7566;--gold:#C9A36B;--rose:#C9707F;--ok:#8C6A4A}
+@media(prefers-color-scheme:dark){:root{--bg:#241C17;--bg2:#2B211B;--card:#30251E;--ink:#F3E8DA;--mute:#BCA998;--gold:#D4B07A;--rose:#E39AA6;--ok:#D8B48C}}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(180deg,var(--bg),var(--bg2));color:var(--ink);font:17px/1.65 Georgia,"Songti SC","Noto Serif CJK SC",serif;min-height:100vh}
+main{max-width:560px;margin:0 auto;padding:40px 18px 48px;text-align:center}
+img.logo{height:96px;width:auto}h1{font-weight:400;font-size:30px;margin:14px 0 2px}.zh{color:var(--mute);letter-spacing:4px;margin:0 0 18px}
+.lead{color:var(--mute);margin:0 0 28px}
+.btn{display:block;width:100%;font:inherit;font-size:19px;text-decoration:none;text-align:center;padding:16px 20px;border-radius:99px;margin:12px 0;cursor:pointer}
+.primary{background:var(--gold);color:#fff;border:1px solid var(--gold)}.second{background:transparent;color:var(--ink);border:1px solid var(--gold)}
+.btn small{display:block;font-size:14px;opacity:.85}
+#host{display:none;background:var(--card);border:1px solid var(--gold);border-radius:16px;padding:16px 18px;margin:14px 0;text-align:left}
+#host.open{display:block}#host h2{font-weight:400;font-size:19px;margin:0 0 6px;color:var(--ok)}#host p{margin:6px 0}#host a.mail{color:var(--ok);font-size:18px}
+footer{color:var(--mute);font-size:14px;margin-top:34px}footer a{color:var(--ok)}
+</style></head><body><main>
+<img class="logo" src="https://reading.springtimely.com/logo.png" alt="Springtime Daisies">
+<h1>Springtime Daisies</h1><p class="zh">万物复苏</p>
+<p class="lead">Tarot, compatibility and monthly fortune readings, for reflection and a little joy.</p>
+
+<a class="btn primary" href="https://reading.springtimely.com/shop.html">Get a reading<small>Tarot · Compatibility · Full Monthly Fortune</small></a>
+<button class="btn second" id="hb" aria-expanded="false" aria-controls="host">Host an Oracle Box</button>
+
+<div id="host" role="region" aria-label="Host an Oracle Box">
+  <h2>Host an Oracle Box</h2>
+  <p>Want a Springtime Oracle Box at your cafe, shop or event? Send us an email and tell us a little about your space:</p>
+  <p><a class="mail" href="mailto:christy@springtimely.com?subject=Host%20an%20Oracle%20Box&body=Hi%20Christy%2C%0A%0AI%27d%20like%20to%20host%20an%20Oracle%20Box.%0A%0ABusiness%20%2F%20venue%20name%3A%0ALocation%3A%0AAbout%20how%20many%20visitors%20per%20day%3A%0AMy%20name%20and%20phone%20number%3A%0A">christy@springtimely.com</a></p>
+  <p style="color:var(--mute);font-size:15px">We will reply to arrange a chat.</p>
+</div>
+
+<footer>Springtime Daisies, Singapore · <a href="https://instagram.com/springtime_daisies" rel="noopener">@springtime_daisies</a><br>Readings are for reflection and entertainment only. They are not professional, medical, legal or financial advice.</footer>
+</main>
+<script>
+var b=document.getElementById("hb"),h=document.getElementById("host");
+b.onclick=function(){var o=h.classList.toggle("open");b.setAttribute("aria-expanded",o);if(o)h.scrollIntoView({behavior:"smooth",block:"nearest"});};
+</script></body></html>
